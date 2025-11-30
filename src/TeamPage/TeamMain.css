@@ -1,0 +1,118 @@
+/* 전체 배경 */
+.team-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  background: linear-gradient(180deg, #f4f4f4 0%, #dedede 100%);
+}
+
+/* HEADER */
+.team-header {
+  width: 100%;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.team-logo {
+  height: 26px;
+}
+
+.team-header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.top-btn {
+  padding: 6px 20px;
+  border-radius: 20px;
+  border: 1px solid black;
+  cursor: pointer;
+}
+
+.top-btn.white {
+  background: white;
+}
+
+.top-btn.black {
+  background: black;
+  color: white;
+  border: none;
+}
+
+.team-header-line {
+  width: 100%;
+  height: 1px;
+  background: #dadada;
+  margin-top: 8px;
+}
+
+/* MAIN */
+.team-main {
+  display: flex;
+  justify-content: flex-start;
+  padding-top: 70px;
+  padding-left: 140px; /* 전체 오른쪽으로 밀면 안되므로 유지 */
+}
+
+/* LEFT IMAGE BOX — 🔥 이미지 더 오른쪽 + 크기 작게 */
+.left-shape-box {
+  width: 300px;
+  margin-top: 20px;
+
+  /* 🔥 이미지 전체를 오른쪽으로 이동 */
+
+  transform: translateY(110px);
+}
+
+.big-dongle {
+  width: 240px;    /* 🔥 기존보다 작게 */
+}
+
+.big-shadow {
+  width: 250px;    /* 🔥 그림자도 축소 */
+  margin-bottom: 23px;
+  margin-top: -100px;
+  margin-left: 160px;
+}
+
+/* RIGHT CONTENT — 🔥 글씨 + 버튼을 더 오른쪽으로 */
+.right-content {
+  margin-left: 400px;   /* 기존보다 더 오른쪽으로 */
+  width: 650px;
+}
+
+/* SECTION */
+.team-section {
+  margin-bottom: 110px;
+}
+
+.team-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.team-sub {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 16px;
+}
+
+.team-btn {
+  padding: 6px 18px;
+  background: black;
+  color: white;
+  border-radius: 16px;
+  border: none;
+  cursor: pointer;
+}
+
+.team-section-line {
+  width: 70%;
+  height: 1px;
+  background: #b1b0b0;
+  margin: 30px 0;
+}

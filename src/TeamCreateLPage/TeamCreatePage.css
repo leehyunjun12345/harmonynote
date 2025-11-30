@@ -1,0 +1,189 @@
+/* 글자가 안 보이는 경우 대비 : 이 페이지 안은 무조건 검정 텍스트 */
+.tc-wrapper,
+.tc-wrapper * {
+  color: #000;
+  box-sizing: border-box;
+}
+
+/* 전체 배경 / 중앙 정렬 */
+.tc-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #f7f7f7 0%, #e5e5e5 100%);
+  font-family: "Pretendard", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* HEADER */
+.tc-header {
+  width: 100%;
+  max-width: 1400px;
+  padding: 22px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.tc-logo {
+  height: 28px;
+}
+
+.tc-header-right {
+  display: flex;
+  gap: 14px;
+}
+
+.tc-btn {
+  padding: 6px 24px;
+  border-radius: 20px;
+  border: 1px solid #000;
+  font-size: 14px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.tc-btn.black {
+  background: #000;
+  color: #fff;
+  border: none;
+}
+
+.tc-header-line {
+  width: 100%;
+  max-width: 1400px;
+  height: 1px;
+  background: #d0d0d0;
+}
+
+/* MAIN 레이아웃 */
+.tc-main {
+  width: 100%;
+  max-width: 1400px;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 80px;
+}
+
+/* ===== LEFT 영역 : 제목 + 동그라미 ===== */
+.tc-left {
+  width: 50%;
+  position: relative;
+  padding-left: 140px;
+   /* 제목이 왼쪽으로 붙도록 */
+}
+
+/* 제목 / 서브텍스트 */
+.tc-left-text {
+  margin-top: 10px;
+}
+
+.tc-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-top: -50px;
+  margin-left: -100px;
+
+}
+
+.tc-sub {
+  font-size: 16px;
+  color: #333;
+  margin-left: -100px;
+}
+
+/* 동그라미 + 그림자는 아래쪽 */
+.tc-left-circle {
+  left: 120px;
+  margin-left: -140px; /* 아래쪽 선과 맞춰서 위치 조정 */
+}
+
+.tc-dongle {
+  width: 320px;
+  height: 320px;
+  position: absolute;
+  bottom: 10px;
+  margin-top: -170px;
+}
+
+.tc-shadow {
+  width: 320px;
+  position: absolute;
+  left: 170px;
+  bottom: -4px;
+  opacity: 0.75;
+}
+
+/* ===== RIGHT 영역 : 폼 ===== */
+.tc-right {
+  width: 50%;
+  padding-right: 90px;
+    margin-top: -40px;
+}
+
+.tc-form-group {
+  margin-bottom: 40px;
+}
+
+.tc-label {
+  font-size: 15px;
+  margin-bottom: 6px;
+  display: block;
+}
+
+/* 라인 (team name 위의 가는 선) */
+.tc-line {
+  width: 100%;
+  height: 1px;
+  background: #bfbfbf;
+  margin-bottom: 10px;
+}
+
+.tc-input {
+  width: 100%;
+  height: 42px;
+  border-radius: 22px;
+  border: none;
+  padding: 10px 20px;
+  background: #757575;
+  color: #fff;
+}
+
+/* textarea */
+.tc-textarea {
+  width: 100%;
+  height: 260px;
+  border-radius: 22px;
+  border: none;
+  padding: 18px 20px;
+  background: #757575;
+  color: #fff;
+  resize: none;
+}
+
+/* 제출 버튼 */
+.tc-submit-wrap {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 12px;
+}
+
+.tc-submit {
+  padding: 8px 32px;
+  border-radius: 20px;
+  border: none;
+  background: #000;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* 맨 아래 가로선 */
+.tc-bottom-line {
+  width: 100%;
+  max-width: 1400px;
+  height: 2px;
+  background: #bcbcbc;
+  margin-top: 160px;
+}

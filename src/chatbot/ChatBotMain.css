@@ -1,0 +1,167 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Pretendard", sans-serif;
+}
+
+body {
+  background: #eaeaea;
+}
+
+/* MAIN WRAPPER */
+.chatbot-wrapper {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  background: linear-gradient(180deg, #f4f4f4 0%, #dcdcdc 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+.cb-header {
+  padding: 25px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* 로고 이미지 */
+.cb-logo {
+  height: 32px;
+  object-fit: contain;
+}
+
+/* 헤더 밑 얇은 줄 */
+.cb-header-line {
+  width: 100%;
+  height: 1px;
+  background: #dcdcdc;
+}
+
+/* LIST / GO BACK 버튼들 */
+.cb-btn-area {
+  display: flex;
+  gap: 10px;
+}
+
+.cb-btn {
+  padding: 6px 22px;
+  border-radius: 20px;
+  font-size: 13px;
+  cursor: pointer;
+  border: 1px solid #000;
+}
+
+.cb-btn.white {
+  background: #fff;
+}
+
+.cb-btn.black {
+  background: #000;
+  color: #fff;
+  border: none;
+}
+
+/* 헤더 아래 햄버거 */
+.ham-under {
+  width: 30px;
+  margin-top: 10px;
+  margin-left: 40px;
+}
+
+/* MAIN CENTER */
+.cb-main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 100px;
+}
+
+/* CHAT AREA */
+.chat-area {
+  width: 100%;
+  max-width: 900px;
+  padding: 0 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* USER & AI 메시지 스타일 */
+.msg-user,
+.msg-ai {
+  padding: 12px 16px;
+  max-width: 75%;
+  border-radius: 14px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* 사용자 (오른쪽) */
+.msg-user {
+  background: #000;
+  color: #fff;
+  align-self: flex-end;
+  margin-right: -100px;
+}
+
+/* AI (왼쪽) */
+.msg-ai {
+  background: #fff;
+  color: #000;
+  align-self: flex-start;
+  border: 1px solid #c9c9c9;
+    margin-left: -140px;
+}
+
+/* FOOTER INPUT BOX */
+.cb-footer {
+  height: 80px;
+  border-top: 1px solid #ccc;
+  display: flex;
+  align-items: center;
+  padding: 0 40px;
+  gap: 20px;
+}
+
+.cb-input-container {
+  flex: 1;
+  height: 40px;
+  background: #bfbfbf;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  padding: 0 15px;
+  gap: 10px;
+}
+
+.cb-small-icon {
+  width: 22px;
+  opacity: 0.9;
+}
+
+.cb-input {
+  flex: 1;
+  height: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+}
+
+/* PLAY BUTTON */
+.cb-play-btn {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: #000;
+  color: #fff;
+  font-size: 18px;
+  border: none;
+  cursor: pointer;
+}
